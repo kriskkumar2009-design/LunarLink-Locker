@@ -505,3 +505,57 @@ footer p {
         padding: 7px;
     }
 }
+
+/* Homepage */
+.home {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 60px 8%;
+}
+
+.home-content {
+    flex: 1;
+    max-width: 450px;
+}
+
+.home-content h1 {
+    font-size: 48px;
+    margin: 12px 0;
+}
+
+.home-content p {
+    color: #b8c2ce;
+}
+
+.home-image {
+    flex: 1;
+    max-width: 650px;
+}
+
+.home-image img {
+    width: 100%;
+    max-height: 430px;
+    object-fit: contain;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .home {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .home-content h1 {
+        font-size: 36px;
+    }
+
+    .navbar ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
